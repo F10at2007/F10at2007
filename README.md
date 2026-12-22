@@ -14,7 +14,7 @@
 ## 🧑‍💻 About Me
 
 - 🎓 武汉大学 · 本科在读
-- 🤖 方向：**AI Agent**、**Agent 安全** 与自动化科研检测
+- 🤖 方向：**AI Agent**、**Agent 安全** 
 - 🌱 正在学习：LLM Agent、日志分析与 Python 工程化
 - 💡 喜欢把想法做成能跑的代码和开源工具
 - 💬 欢迎交流 AI Agent / 安全 / 开源
