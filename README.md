@@ -19,6 +19,16 @@
 - 💡 喜欢把想法做成能跑的代码和开源工具
 - 💬 欢迎交流 AI Agent / 安全 / 开源
 
+## 📫 Contact
+
+<p align="center">
+  <a href="mailto:float2007@outlook.com"><img src="https://img.shields.io/badge/Email-float2007@outlook.com-EA4335?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
+  <a href="tencent://message/?uin=2982494139"><img src="https://img.shields.io/badge/QQ-2982494139-12B7F5?style=for-the-badge&logo=tencentqq&logoColor=white" alt="QQ" /></a>
+</p>
+
+- 📧 Email：[float2007@outlook.com](mailto:float2007@outlook.com)
+- 💬 QQ：2982494139
+
 ## 🛠️ Tech Stack
 
 <p align="center">
